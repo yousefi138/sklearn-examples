@@ -1,0 +1,8 @@
+# Data files
+*tar.gz
+*xslx
+*DS_Store
+*.ipynb_checkpoints*
+
+# Config
+config.yml
